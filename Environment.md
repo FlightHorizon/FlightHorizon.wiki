@@ -1,8 +1,6 @@
-# Environment
-
-## Lighting
+# Lighting
 - [DayCycleManager](Lighting/DayCycleManager)
 - [LightingManager](Lighting/LightingManager)
 
-## Physics
+# Physics
 - [Physics Engine](Physics/PhysicsEngine)
