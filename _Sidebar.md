@@ -1,4 +1,0 @@
-* Home
-* Structure
-* Environment
-  * Environment
